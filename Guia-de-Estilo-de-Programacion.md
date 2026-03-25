@@ -1,7 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Guía de Estilo de Programación — Kibo</h1>
-<blockquote>
 
 </ol>
 <hr>
