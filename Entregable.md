@@ -15,3 +15,23 @@ Adicionalmente, la plataforma incorporará funcionalidades que mejoran la experi
 Los actores principales del sistema son el usuario (cliente) y el administrador. El usuario interactúa con la plataforma para explorar productos y realizar compras, mientras que el administrador se encarga de la gestión del contenido del sistema, asegurando la disponibilidad y actualización de los productos, así como el control de los pedidos realizados.
 
 El beneficio principal de esta propuesta radica en ofrecer una solución digital que centraliza la compra de productos para mascotas, mejorando la accesibilidad y organización del proceso. Además, se busca brindar una experiencia de usuario más eficiente e intuitiva mediante herramientas que faciliten la búsqueda, selección y seguimiento de productos, aportando valor tanto a los clientes como a los administradores del sistema.
+
+## 3. Diagrama de Clases y Diagrama de Flujo
+
+### Diagrama de Clases
+
+<img width="658" height="593" alt="image" src="https://github.com/user-attachments/assets/d423d039-2891-42ed-a4a0-a53fd8a17e64" />
+
+### Diagrama de Flujo
+
+<img width="782" height="1104" alt="image" src="https://github.com/user-attachments/assets/07bad631-b4e1-41c6-846d-9b993de61094" />
+
+
+<img width="462" height="1350" alt="image" src="https://github.com/user-attachments/assets/1c038ba9-9de9-4979-81b2-de596cd380e1" />
+
+## 4. Diagrama de Arquitectura
+
+<img width="975" height="876" alt="image" src="https://github.com/user-attachments/assets/04b46a43-01c9-4668-9c7e-4fc2b2441ef4" />
+
+
+
