@@ -95,7 +95,7 @@ products = Product.objects.filter(
     stock__gt=0,
 ).order_by('-created_at')
 
-# ❌ Incorrecto
+#  Incorrecto
 from store.models import Product, Category, Cart, Order, CartItem, OrderItem, Review, Wishlist
 </code></pre>
 <h3>Líneas en blanco</h3>
@@ -103,7 +103,7 @@ from store.models import Product, Category, Cart, Order, CartItem, OrderItem, Re
 <li><strong>2 líneas en blanco</strong> entre funciones y clases a nivel de módulo.</li>
 <li><strong>1 línea en blanco</strong> entre métodos dentro de una clase.</li>
 </ul>
-<pre><code class="language-python"># ✅ Correcto
+<pre><code class="language-python">#  Correcto
 class Product(models.Model):
     name = models.CharField(max_length=200)
 
@@ -150,23 +150,6 @@ Archivos estáticos | snake_case | main_styles.css
 > **Guía base adoptada:** [[PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/)](https://peps.python.org/pep-0008/)
 >
 > PEP 8 es el estándar oficial de Python, mantenido por la Python Software Foundation. En Kibo lo adoptamos como base y añadimos reglas específicas para Django y para las convenciones propias del equipo.
-
----
-
-## Índice
-
-1. [[Por qué PEP 8](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#1-por-qu%C3%A9-pep-8)](#1-por-qué-pep-8)
-2. [[Herramienta de verificación automática](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#2-herramienta-de-verificaci%C3%B3n-autom%C3%A1tica)](#2-herramienta-de-verificación-automática)
-3. [[Formato general del código](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#3-formato-general-del-c%C3%B3digo)](#3-formato-general-del-código)
-4. [[Nomenclatura](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#4-nomenclatura)](#4-nomenclatura)
-5. [[Imports](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#5-imports)](#5-imports)
-6. [[Modelos Django](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#6-modelos-django)](#6-modelos-django)
-7. [[Vistas (Views)](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#7-vistas-views)](#7-vistas-views)
-8. [[URLs](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#8-urls)](#8-urls)
-9. [[Templates](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#9-templates)](#9-templates)
-10. [[Comentarios y docstrings](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#10-comentarios-y-docstrings)](#10-comentarios-y-docstrings)
-11. [[Comentario de autor obligatorio](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#11-comentario-de-autor-obligatorio)](#11-comentario-de-autor-obligatorio)
-12. [[Qué NO hacer — Resumen de violaciones frecuentes](https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#12-qu%C3%A9-no-hacer--resumen-de-violaciones-frecuentes)](#12-qué-no-hacer--resumen-de-violaciones-frecuentes)
 
 ---
 
