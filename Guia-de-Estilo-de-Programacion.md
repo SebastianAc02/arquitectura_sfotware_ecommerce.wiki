@@ -65,14 +65,14 @@ exclude =
 <h2>3. Formato general del código</h2>
 <h3>Indentación</h3>
 <p>PEP 8 exige <strong>4 espacios</strong> por nivel. Nunca usar tabs.</p>
-<pre><code class="language-python"># ✅ Correcto
+<pre><code class="language-python">#  Correcto
 def get_total(self):
     total = 0
     for item in self.items.all():
         total += item.get_subtotal()
     return total
 
-# ❌ Incorrecto — 2 espacios
+#  Incorrecto — 2 espacios
 def get_total(self):
   total = 0
   return total
@@ -80,7 +80,7 @@ def get_total(self):
 <h3>Longitud de línea</h3>
 <p>Máximo <strong>119 caracteres</strong> por línea (PEP 8 recomienda 79, pero en proyectos Django modernos 119 es ampliamente aceptado).</p>
 <p>Cuando una línea es demasiado larga, se rompe usando paréntesis:</p>
-<pre><code class="language-python"># ✅ Correcto
+<pre><code class="language-python">#  Correcto
 from store.models import (
     Product,
     Category,
@@ -88,7 +88,7 @@ from store.models import (
     Order,
 )
 
-# ✅ Correcto — query larga
+#  Correcto — query larga
 products = Product.objects.filter(
     category=category,
     is_active=True,
@@ -119,11 +119,11 @@ class Category(models.Model):
     name = models.CharField(max_length=100)
 </code></pre>
 <h3>Espacios alrededor de operadores</h3>
-<pre><code class="language-python"># ✅ Correcto
+<pre><code class="language-python">#  Correcto
 subtotal = price * quantity
 is_valid = stock &gt; 0
 
-# ❌ Incorrecto
+#  Incorrecto
 subtotal=price*quantity
 is_valid=stock&gt;0
 </code></pre>
@@ -238,7 +238,7 @@ def get_total(self):
         total += item.get_subtotal()
     return total
 
-# ❌ Incorrecto — 2 espacios
+#  Incorrecto — 2 espacios
 def get_total(self):
   total = 0
   return total
@@ -251,7 +251,7 @@ Máximo **119 caracteres** por línea (PEP 8 recomienda 79, pero en proyectos Dj
 Cuando una línea es demasiado larga, se rompe usando paréntesis:
 
 ```python
-# ✅ Correcto
+#  Correcto
 from store.models import (
     Product,
     Category,
@@ -259,14 +259,14 @@ from store.models import (
     Order,
 )
 
-# ✅ Correcto — query larga
+#  Correcto — query larga
 products = Product.objects.filter(
     category=category,
     is_active=True,
     stock__gt=0,
 ).order_by('-created_at')
 
-# ❌ Incorrecto
+#  Incorrecto
 from store.models import Product, Category, Cart, Order, CartItem, OrderItem, Review, Wishlist
 ```
 
@@ -276,7 +276,7 @@ from store.models import Product, Category, Cart, Order, CartItem, OrderItem, Re
 - **1 línea en blanco** entre métodos dentro de una clase.
 
 ```python
-# ✅ Correcto
+#  Correcto
 class Product(models.Model):
     name = models.CharField(max_length=200)
 
@@ -295,11 +295,11 @@ class Category(models.Model):
 ### Espacios alrededor de operadores
 
 ```python
-# ✅ Correcto
+#  Correcto
 subtotal = price * quantity
 is_valid = stock > 0
 
-# ❌ Incorrecto
+#  Incorrecto
 subtotal=price*quantity
 is_valid=stock>0
 ```
@@ -325,11 +325,11 @@ Esta es la sección más importante para mantener consistencia en todo el proyec
 **Los nombres deben ser descriptivos, no abreviados:**
 
 ```python
-# ✅ Correcto
+#  Correcto
 for order_item in order.items.all():
     subtotal = order_item.get_subtotal()
 
-# ❌ Incorrecto — abreviaturas que no comunican nada
+#  Incorrecto — abreviaturas que no comunican nada
 for oi in o.items.all():
     st = oi.gs()
 ```
@@ -337,12 +337,12 @@ for oi in o.items.all():
 **Los booleanos deben leerse como preguntas:**
 
 ```python
-# ✅ Correcto
+#  Correcto
 is_active = True
 has_stock = False
 is_admin = True
 
-# ❌ Incorrecto
+#  Incorrecto
 active = True
 stock = False
 admin = True
@@ -351,12 +351,12 @@ admin = True
 **Los métodos que retornan valores deben empezar con verbo:**
 
 ```python
-# ✅ Correcto
+#  Correcto
 def get_total(self): ...
 def calculate_discount(self): ...
 def is_available(self): ...
 
-# ❌ Incorrecto
+#  Incorrecto
 def total(self): ...
 def discount(self): ...
 def available(self): ...
@@ -375,7 +375,7 @@ PEP 8 define un orden estricto para los imports, separados por una línea en bla
 ```
 
 ```python
-# ✅ Correcto
+#  Correcto
 # 1. Estándar
 from decimal import Decimal
 
@@ -396,11 +396,11 @@ from accounts.models import UserProfile
 - Agrupar imports del mismo módulo en una sola línea con paréntesis.
 
 ```python
-# ✅ Correcto
+#  Correcto
 from django.db import models, transaction
 from django.contrib.auth.decorators import login_required
 
-# ❌ Incorrecto
+# Incorrecto
 from django.db import *
 import models, transaction
 ```
@@ -452,7 +452,7 @@ class Order(models.Model):
 Siguiendo el principio **Fat Model, Thin View** del plan arquitectónico, toda lógica de negocio vive en el modelo:
 
 ```python
-# ✅ Correcto — lógica en el modelo
+# Correcto — lógica en el modelo
 class Product(models.Model):
     def is_available(self):
         return self.is_active and self.stock > 0
@@ -461,7 +461,7 @@ class Product(models.Model):
         self.stock -= qty
         self.save()
 
-# ❌ Incorrecto — lógica de negocio en la view
+#  Incorrecto — lógica de negocio en la view
 def checkout_view(request):
     product = Product.objects.get(id=product_id)
     if product.is_active and product.stock > 0:  # esto debe estar en el modelo
@@ -492,13 +492,13 @@ class OrderCreateView(CreateView): ...
 Una view solo debe: recibir el request, llamar al modelo o servicio, y retornar una respuesta. Sin lógica de negocio.
 
 ```python
-# ✅ Correcto — view delgada
+#  Correcto — view delgada
 def checkout_view(request):
     cart = request.user.cart
     order = OrderService.create_from_cart(cart)
     return redirect('store:order_detail', pk=order.pk)
 
-# ❌ Incorrecto — view con lógica de negocio
+#  Incorrecto — view con lógica de negocio
 def checkout_view(request):
     cart = request.user.cart
     total = sum(item.product.price * item.quantity for item in cart.items.all())
@@ -518,7 +518,7 @@ def checkout_view(request):
 ### Formato de los `urlpatterns`
 
 ```python
-# ✅ Correcto
+#  Correcto
 app_name = 'store'
 
 urlpatterns = [
@@ -567,10 +567,10 @@ accounts/
 Los templates **solo muestran datos**, nunca los calculan:
 
 ```django
-{# ✅ Correcto — el modelo calculó el total, el template solo lo muestra #}
+{#  Correcto — el modelo calculó el total, el template solo lo muestra #}
 <p>Total: ${{ cart.get_total }}</p>
 
-{# ❌ Incorrecto — lógica de negocio en el template #}
+{#  Incorrecto — lógica de negocio en el template #}
 {% set total = 0 %}
 {% for item in cart.items.all %}
   {% set total = total + item.product.price * item.quantity %}
@@ -598,12 +598,12 @@ Siempre extender del base correspondiente. Nunca mezclar las dos jerarquías:
 Deben explicar el **por qué**, no el qué. El código ya dice qué hace:
 
 ```python
-# ✅ Correcto — explica la razón del diseño
+#  Correcto — explica la razón del diseño
 # Copiamos el precio al momento de la compra para que facturas
 # históricas no cambien si el precio del producto se actualiza.
 unit_price = models.DecimalField(max_digits=10, decimal_places=2)
 
-# ❌ Incorrecto — repite lo que el código ya dice
+#  Incorrecto — repite lo que el código ya dice
 # campo de precio decimal con 10 dígitos y 2 decimales
 unit_price = models.DecimalField(max_digits=10, decimal_places=2)
 ```
