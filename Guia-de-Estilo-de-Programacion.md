@@ -6,20 +6,7 @@
 <p>PEP 8 es el estándar oficial de Python, mantenido por la Python Software Foundation. En Kibo lo adoptamos como base y añadimos reglas específicas para Django y para las convenciones propias del equipo.</p>
 </blockquote>
 <hr>
-<h2>Índice</h2>
-<ol>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#1-por-qu%C3%A9-pep-8">Por qué PEP 8</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#2-herramienta-de-verificaci%C3%B3n-autom%C3%A1tica">Herramienta de verificación automática</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#3-formato-general-del-c%C3%B3digo">Formato general del código</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#4-nomenclatura">Nomenclatura</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#5-imports">Imports</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#6-modelos-django">Modelos Django</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#7-vistas-views">Vistas (Views)</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#8-urls">URLs</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#9-templates">Templates</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#10-comentarios-y-docstrings">Comentarios y docstrings</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#11-comentario-de-autor-obligatorio">Comentario de autor obligatorio</a></li>
-<li><a href="https://claude.ai/chat/ad5f90bf-bc6f-465a-9866-b3396652873f#12-qu%C3%A9-no-hacer--resumen-de-violaciones-frecuentes">Qué NO hacer — Resumen de violaciones frecuentes</a></li>
+
 </ol>
 <hr>
 <h2>1. Por qué PEP 8</h2>
