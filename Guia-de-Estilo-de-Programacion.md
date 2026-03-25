@@ -2,10 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Guía de Estilo de Programación — Kibo</h1>
 <blockquote>
-<p><strong>Guía base adoptada:</strong> <a href="https://peps.python.org/pep-0008/">PEP 8 – Style Guide for Python Code</a></p>
-<p>PEP 8 es el estándar oficial de Python, mantenido por la Python Software Foundation. En Kibo lo adoptamos como base y añadimos reglas específicas para Django y para las convenciones propias del equipo.</p>
-</blockquote>
-<hr>
 
 </ol>
 <hr>
